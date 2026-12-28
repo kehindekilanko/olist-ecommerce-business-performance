@@ -183,5 +183,3 @@ Based on the analysis, the following recommendations were identified:
 Data Analyst | Business Intelligence | Data Analytics
 
 ---
-
-*This project was developed as part of my data analytics portfolio to demonstrate how business data can be transformed into actionable insights using Power BI.*
